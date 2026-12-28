@@ -1,4 +1,4 @@
-# iceCreamSystem
+# 冷饮电商
 这个项目实际上是一个用 Java Servlet + JSP + MySQL 实现的传统“冷饮商城”
 主要功能
 - 商品展示：分页浏览、按价格区间筛选、显示库存和销量。
