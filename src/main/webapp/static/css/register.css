@@ -1,0 +1,157 @@
+/* ===== Ice cream member registration ===== */
+body.register-page {
+    overflow-y: auto;
+}
+
+body.register-page .auth-shell {
+    min-height: min(830px, calc(100vh - 48px));
+}
+
+body.register-page .auth-panel {
+    padding-top: 42px;
+    padding-bottom: 24px;
+}
+
+.register-page .auth-card {
+    width: 100%;
+    max-width: 540px;
+    padding: 30px;
+}
+
+.register-page .auth-card__subtitle {
+    margin-top: 10px !important;
+}
+
+.register-page .auth-message {
+    min-height: 42px;
+    margin: 22px 0 20px !important;
+}
+
+.register-page .auth-message.is-success {
+    border-color: rgba(126, 229, 211, 0.3);
+    background: rgba(126, 229, 211, 0.1);
+    color: #a7f4e7;
+}
+
+.register-page .auth-message.is-success svg {
+    color: #a7f4e7;
+}
+
+.register-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px 15px;
+}
+
+.register-form .auth-field {
+    gap: 8px;
+}
+
+.register-form .auth-input {
+    height: 51px;
+}
+
+.auth-field--full {
+    grid-column: 1 / -1;
+}
+
+.register-captcha {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 142px;
+    gap: 11px;
+}
+
+.captcha-button {
+    position: relative;
+    height: 51px;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.08);
+    cursor: pointer;
+    transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.captcha-button:hover {
+    border-color: rgba(255, 200, 220, 0.55);
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.13);
+}
+
+.captcha-button img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.register-submit {
+    grid-column: 1 / -1;
+    margin-top: 3px;
+}
+
+.register-note {
+    grid-column: 1 / -1;
+    color: rgba(231, 244, 241, 0.42);
+    font-size: 10px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.register-page .auth-switch {
+    margin-top: 20px !important;
+}
+
+@media (max-width: 1180px) {
+    .register-page .auth-shell {
+        width: min(700px, calc(100% - 32px));
+        grid-template-columns: 1fr;
+    }
+
+    .register-page .auth-visual {
+        min-height: auto;
+        padding-bottom: 34px;
+    }
+
+    .register-page .auth-visual__content {
+        padding: 52px 0 28px;
+    }
+
+    .register-page .visual-scene {
+        right: -78px;
+        bottom: -12px;
+        opacity: 0.38;
+        transform: scale(0.8);
+    }
+
+    .register-page .auth-panel {
+        min-height: 610px;
+    }
+}
+
+@media (max-width: 600px) {
+    .register-page .auth-panel {
+        padding: 38px 19px 22px;
+    }
+
+    .register-page .auth-card {
+        padding: 25px 20px;
+    }
+
+    .register-form {
+        grid-template-columns: 1fr;
+    }
+
+    .register-form .auth-field,
+    .auth-field--full,
+    .register-submit,
+    .register-note {
+        grid-column: 1;
+    }
+
+    .register-page .auth-visual h1 {
+        font-size: 34px;
+    }
+}

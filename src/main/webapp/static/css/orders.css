@@ -1,0 +1,56 @@
+﻿/* ===== Member order center ===== */
+.orders-main { margin-top: 28px; }
+.orders-hero { position: relative; min-height: 250px; padding: 42px 48px; display: flex; align-items: center; justify-content: space-between; gap: 30px; overflow: hidden; border-radius: 34px; background: radial-gradient(circle at 82% 14%, rgba(255, 157, 196, 0.24), transparent 29%), radial-gradient(circle at 65% 95%, rgba(86, 224, 204, 0.2), transparent 34%), linear-gradient(135deg, #0c3039, #15474a 48%, #251a3c); box-shadow: 0 28px 75px rgba(19, 67, 72, 0.22); isolation: isolate; }
+.orders-hero::before { content: ""; position: absolute; z-index: -1; right: -130px; top: -190px; width: 440px; height: 440px; border: 1px solid rgba(255, 255, 255, 0.13); border-radius: 50%; box-shadow: 0 0 0 68px rgba(255, 255, 255, 0.022), 0 0 0 136px rgba(255, 255, 255, 0.012); animation: orderOrbit 20s linear infinite; }
+.orders-hero__eyebrow { color: #aaf3e7; font-family: Georgia, serif; font-size: 11px; font-weight: 700; letter-spacing: 0.23em; }
+.orders-hero h1 { margin: 14px 0 0; color: #fffaf7; font-family: "Songti SC", "STSong", Georgia, serif; font-size: clamp(38px, 4.5vw, 62px); font-weight: 500; line-height: 1.18; letter-spacing: -0.045em; }
+.orders-hero h1 em { color: #ffc3d9; font-style: normal; }
+.orders-hero__description { max-width: 510px; margin: 15px 0 0 !important; color: rgba(228, 247, 243, 0.64); font-size: 14px; line-height: 1.8; }
+.orders-hero__visual { position: relative; width: 270px; height: 160px; flex: 0 0 auto; }
+.orders-float { position: absolute; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 22px; box-shadow: 0 22px 48px rgba(0, 0, 0, 0.3); }
+.orders-float img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.orders-float--one { left: 20px; top: 8px; width: 110px; height: 136px; transform: rotate(-8deg); }
+.orders-float--two { right: 16px; top: 35px; width: 122px; height: 138px; transform: rotate(9deg); }
+.orders-float--three { left: 100px; bottom: -4px; width: 82px; height: 92px; border-radius: 17px; transform: rotate(2deg); }
+.orders-layout { margin-top: 24px; display: grid; gap: 22px; }
+.orders-panel { padding: 26px; border: 1px solid rgba(218, 235, 233, 0.96); border-radius: 28px; background: rgba(255, 255, 255, 0.91); box-shadow: 0 18px 50px rgba(34, 83, 83, 0.09); }
+.orders-panel__head { padding-bottom: 18px; display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; border-bottom: 1px solid #e6f0ef; }
+.orders-panel__head h2 { margin: 5px 0 0; color: #17363c; font-family: "Songti SC", "STSong", Georgia, serif; font-size: 29px; font-weight: 500; }
+.orders-panel__eyebrow { color: #e45b91; font-family: Georgia, serif; font-size: 10px; font-weight: 700; letter-spacing: 0.2em; }
+.orders-panel__hint { color: #8aa0a2; font-size: 11px; }
+.orders-table-wrap { width: 100%; overflow-x: auto; }
+.orders-table { width: 100%; margin: 0 !important; border-collapse: separate !important; border-spacing: 0 10px !important; }
+.orders-table tr:first-child td { padding: 9px 14px; border: 0 !important; background: transparent; color: #8ca0a2; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
+.orders-table td { padding: 18px 14px; border-top: 1px solid #e7f0ef !important; border-bottom: 1px solid #e7f0ef !important; background: #fbfefd; color: #587276; font-size: 12px; }
+.orders-table td:first-child { border-left: 1px solid #e7f0ef !important; border-radius: 15px 0 0 15px; }
+.orders-table td:last-child { border-right: 1px solid #e7f0ef !important; border-radius: 0 15px 15px 0; }
+.orders-table tbody tr, .orders-table tr:not(:first-child) { transition: transform 180ms ease; }
+.orders-table tr:not(:first-child):hover td { border-color: #cfe8e4 !important; background: #f2fbf9; }
+.order-id { color: #17363c; font-family: Consolas, monospace; font-size: 12px; font-weight: 800; }
+.order-price { color: #e05288; font-family: Georgia, serif; font-size: 17px; font-weight: 800; }
+.order-status { display: inline-flex; padding: 6px 10px; border-radius: 999px; font-size: 10px; font-weight: 800; white-space: nowrap; }
+.order-status--pending { background: #fff4d9; color: #ad7420; }
+.order-status--shipping { background: #e5f8f5; color: #18796f; }
+.order-status--done { background: #e8f0ff; color: #4666ae; }
+.order-link { min-height: 36px; padding: 0 12px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; background: #173f47; color: #fff !important; font-size: 10px; font-weight: 800; text-decoration: none; transition: transform 180ms ease, box-shadow 180ms ease; }
+.order-link:hover { transform: translateY(-1px); box-shadow: 0 9px 20px rgba(20, 83, 83, 0.2); }
+.orders-empty { padding: 72px 24px; display: grid; justify-items: center; gap: 14px; text-align: center; }
+.orders-empty__icon { width: 88px; height: 88px; display: grid; place-items: center; border-radius: 29px; background: linear-gradient(145deg, #eaf9f6, #fff0f5); color: #24857a; }
+.orders-empty h2 { margin: 3px 0 0; color: #17363c; font-family: "Songti SC", "STSong", Georgia, serif; font-size: 29px; font-weight: 500; }
+.orders-empty p { margin: 0; color: #8a9ea0; font-size: 13px; }
+.orders-empty a { padding: 12px 18px; border-radius: 13px; background: linear-gradient(135deg, #ffc2d8, #a8eee2); color: #17343a !important; font-size: 12px; font-weight: 800; text-decoration: none; }
+.order-detail-summary { padding: 24px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.order-detail-stat { padding: 17px; border-radius: 18px; background: #f4fbfa; }
+.order-detail-stat small { display: block; color: #8b9fa1; font-size: 10px; }
+.order-detail-stat strong { display: block; margin-top: 6px; color: #21484e; font-family: Georgia, serif; font-size: 20px; }
+.order-progress { padding: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+.order-progress__step { position: relative; display: grid; justify-items: center; gap: 9px; color: #8ca0a2; font-size: 11px; text-align: center; }
+.order-progress__step::before { content: ""; position: absolute; z-index: 0; top: 18px; left: -50%; width: 100%; height: 1px; background: #dcebea; }
+.order-progress__step:first-child::before { display: none; }
+.order-progress__dot { position: relative; z-index: 1; width: 37px; height: 37px; display: grid; place-items: center; border-radius: 50%; background: #eff8f6; color: #258073; font-weight: 800; }
+.order-progress__step.is-done .order-progress__dot { background: linear-gradient(135deg, #ffc2d8, #9eece0); color: #17343a; box-shadow: 0 10px 24px rgba(93, 197, 181, 0.2); }
+.order-map { min-height: 52px; padding: 0 20px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 14px; background: #173f47; color: #fff !important; font-size: 12px; font-weight: 800; text-decoration: none; }
+@keyframes orderOrbit { to { transform: rotate(360deg); } }
+@media (max-width: 820px) { .orders-hero { padding: 36px 28px; align-items: flex-start; flex-direction: column; } .orders-hero__visual { align-self: center; } .orders-table { min-width: 760px; } .order-detail-summary { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .orders-panel { padding: 20px; } .orders-panel__head { align-items: flex-start; flex-direction: column; } .orders-hero h1 { font-size: 36px; } .order-progress { padding: 20px 8px; } }
+@media (prefers-reduced-motion: reduce) { .orders-hero::before { animation: none !important; } .orders-table tr, .order-link { transition: none; } }

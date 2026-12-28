@@ -1,0 +1,50 @@
+﻿/* ===== Checkout success page ===== */
+.checkout-main { margin-top: 28px; }
+.checkout-shell { position: relative; min-height: 680px; padding: 52px; overflow: hidden; border-radius: 38px; background: radial-gradient(circle at 82% 16%, rgba(255, 154, 195, 0.25), transparent 28%), radial-gradient(circle at 68% 90%, rgba(86, 224, 204, 0.21), transparent 34%), linear-gradient(135deg, #0b3039, #164a4d 48%, #251b3d); box-shadow: 0 34px 90px rgba(18, 63, 69, 0.25); isolation: isolate; }
+.checkout-shell::before { content: ""; position: absolute; z-index: -1; width: 520px; height: 520px; right: -170px; top: -230px; border: 1px solid rgba(255, 255, 255, 0.13); border-radius: 50%; box-shadow: 0 0 0 78px rgba(255, 255, 255, 0.024), 0 0 0 156px rgba(255, 255, 255, 0.013); animation: checkoutOrbit 20s linear infinite; }
+.checkout-head { position: relative; z-index: 2; max-width: 760px; }
+.checkout-eyebrow { color: #abf3e8; font-family: Georgia, serif; font-size: 11px; font-weight: 700; letter-spacing: 0.24em; }
+.checkout-head h1 { margin: 16px 0 0; color: #fffaf7; font-family: "Songti SC", "STSong", Georgia, serif; font-size: clamp(44px, 5.3vw, 72px); font-weight: 500; line-height: 1.14; letter-spacing: -0.05em; }
+.checkout-head h1 em { color: #ffc4da; font-style: normal; }
+.checkout-head p { max-width: 590px; margin: 20px 0 0 !important; color: rgba(228, 247, 243, 0.66); font-size: 14px; line-height: 1.9; }
+.checkout-layout { position: relative; z-index: 2; margin-top: 35px; display: grid; grid-template-columns: minmax(0, 1fr) 380px; align-items: start; gap: 24px; }
+.checkout-card { padding: 31px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 28px; background: rgba(255, 255, 255, 0.075); box-shadow: 0 26px 64px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.09); backdrop-filter: blur(22px); }
+.checkout-success { display: flex; align-items: center; gap: 18px; }
+.checkout-success__icon { width: 76px; height: 76px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 25px; background: linear-gradient(145deg, #ffc2d8, #9fede0); box-shadow: 0 17px 38px rgba(83, 201, 183, 0.24); color: #17363c; animation: checkoutPop 700ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+.checkout-success__icon svg { width: 36px; height: 36px; }
+.checkout-success h2 { margin: 0; color: #fffaf7; font-family: "Songti SC", "STSong", Georgia, serif; font-size: 31px; font-weight: 500; }
+.checkout-success p { margin: 8px 0 0 !important; color: rgba(229, 246, 242, 0.6); font-size: 12px; line-height: 1.7; }
+.checkout-order-id { margin-top: 25px !important; padding: 17px 19px; display: flex; align-items: center; justify-content: space-between; gap: 18px; border: 1px solid rgba(177, 240, 229, 0.2); border-radius: 17px; background: rgba(126, 229, 211, 0.065); }
+.checkout-order-id span { color: rgba(225, 244, 241, 0.55); font-size: 11px; }
+.checkout-order-id strong { color: #fff4f9; font-family: Consolas, monospace; font-size: 16px; letter-spacing: 0.04em; }
+.checkout-progress { margin-top: 27px !important; display: grid; grid-template-columns: repeat(3, 1fr); }
+.checkout-step { position: relative; display: grid; justify-items: center; gap: 9px; color: rgba(227, 246, 242, 0.58); font-size: 10px; text-align: center; }
+.checkout-step::before { content: ""; position: absolute; top: 18px; left: -50%; width: 100%; height: 1px; background: rgba(255, 255, 255, 0.14); }
+.checkout-step:first-child::before { display: none; }
+.checkout-step__dot { position: relative; z-index: 1; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: rgba(255, 255, 255, 0.08); color: rgba(255, 255, 255, 0.5); font-weight: 800; }
+.checkout-step.is-done .checkout-step__dot { background: linear-gradient(135deg, #ffc2d8, #9fede0); box-shadow: 0 11px 26px rgba(83, 201, 183, 0.22); color: #17343a; }
+.checkout-actions { margin-top: 28px !important; display: flex; flex-wrap: wrap; gap: 10px; }
+.checkout-action { min-height: 49px; padding: 0 18px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 14px; color: rgba(255, 255, 255, 0.78) !important; font-size: 12px; font-weight: 800; text-decoration: none; transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease; }
+.checkout-action:hover { transform: translateY(-2px); background: rgba(255, 255, 255, 0.08); }
+.checkout-action--primary { border-color: transparent; background: linear-gradient(125deg, #ffc3d9, #ffe2bd 45%, #9fede0); box-shadow: 0 14px 32px rgba(87, 205, 187, 0.22); color: #17343a !important; }
+.checkout-products { position: relative; overflow: hidden; }
+.checkout-products::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 90% 5%, rgba(255, 171, 205, 0.16), transparent 38%); pointer-events: none; }
+.checkout-products h2 { position: relative; margin: 0; color: #fffaf7; font-family: "Songti SC", "STSong", Georgia, serif; font-size: 25px; font-weight: 500; }
+.checkout-products p { position: relative; margin: 9px 0 0 !important; color: rgba(228, 246, 242, 0.58); font-size: 11px; line-height: 1.7; }
+.checkout-visual { position: relative; height: 245px; margin-top: 22px !important; }
+.checkout-visual__card { position: absolute; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 24px; box-shadow: 0 22px 48px rgba(0, 0, 0, 0.3); }
+.checkout-visual__card img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.checkout-visual__card--one { left: 5px; top: 29px; width: 122px; height: 158px; transform: rotate(-8deg); animation: checkoutFloatOne 5.5s ease-in-out infinite; }
+.checkout-visual__card--two { right: 4px; top: 2px; width: 142px; height: 174px; transform: rotate(8deg); animation: checkoutFloatTwo 6s ease-in-out infinite; }
+.checkout-visual__card--three { left: 50%; bottom: 0; width: 92px; height: 105px; border-radius: 18px; transform: translateX(-50%) rotate(2deg); }
+.checkout-spark { position: absolute; width: 7px; height: 7px; border-radius: 50%; background: #fff4d8; box-shadow: 0 0 18px rgba(255, 244, 216, 0.95); animation: checkoutSpark 2.3s ease-in-out infinite; }
+.checkout-spark--one { left: 48%; top: 14%; }
+.checkout-spark--two { right: 2%; bottom: 18%; animation-delay: -1.1s; }
+@keyframes checkoutOrbit { to { transform: rotate(360deg); } }
+@keyframes checkoutPop { from { opacity: 0; transform: scale(0.7) rotate(-10deg); } to { opacity: 1; transform: scale(1) rotate(0); } }
+@keyframes checkoutFloatOne { 0%,100% { transform: rotate(-8deg) translateY(0); } 50% { transform: rotate(-4deg) translateY(-9px); } }
+@keyframes checkoutFloatTwo { 0%,100% { transform: rotate(8deg) translateY(0); } 50% { transform: rotate(4deg) translateY(8px); } }
+@keyframes checkoutSpark { 0%,100% { opacity: 0.3; transform: scale(0.7); } 50% { opacity: 1; transform: scale(1.2); } }
+@media (max-width: 900px) { .checkout-shell { padding: 40px 32px; } .checkout-layout { grid-template-columns: 1fr; } .checkout-products { order: 2; } }
+@media (max-width: 540px) { .checkout-shell { padding: 32px 20px; border-radius: 28px; } .checkout-head h1 { font-size: 40px; } .checkout-card { padding: 24px 20px; } .checkout-order-id { align-items: flex-start; flex-direction: column; gap: 7px; } .checkout-progress { padding: 0 4px; } }
+@media (prefers-reduced-motion: reduce) { .checkout-shell::before, .checkout-success__icon, .checkout-visual__card, .checkout-spark { animation: none !important; } }
